@@ -51,8 +51,8 @@ public class PlayerController : MonoBehaviour
 
         animator.SetBool("IsJumping", inGround);
 
-        float horizontal = joystick.Horizontal;
-        rb.linearVelocity = new Vector2(horizontal * moveSpeed, rb.linearVelocity.y);
+        //float horizontal = joystick.Horizontal;
+        //rb.linearVelocity = new Vector2(horizontal * moveSpeed, rb.linearVelocity.y);
     }
 
     public void Rebote(Vector2 direccion)
